@@ -30,6 +30,7 @@ export default function Batsman(){
 
     return(
         <div>
+            <h1>This is a Game</h1>
             <h3>Player: Bangladeshi Batsman</h3>
             <h4>six:{sixes}</h4>
             <h4>four:{fours}</h4>
